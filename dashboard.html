@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolão - Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1>Bolão</h1>
+            <div class="header-user">
+                <span id="username"></span>
+                <a href="/logout" class="btn btn-secondary">Sair</a>
+            </div>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="dashboard-grid">
+            <!-- Seção de Jogos -->
+            <section class="section jogos-section">
+                <h2>Meus Palpites</h2>
+                <div id="jogosList" class="jogos-list"></div>
+            </section>
+            
+            <!-- Seção de Placar -->
+            <aside class="section placar-section">
+                <h2>Placar</h2>
+                <div id="placarList" class="placar-list"></div>
+                <button class="btn btn-secondary" id="refreshPlacar">Atualizar</button>
+            </aside>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>
